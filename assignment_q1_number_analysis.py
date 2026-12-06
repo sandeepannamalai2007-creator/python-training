@@ -1,11 +1,8 @@
-# Q1 - Number Analysis in a Range
 L, R = map(int, input().split())
-
 count3 = 0
 count5 = 0
 total = 0
 numbers = []
-
 for i in range(L, R + 1):
     if i % 3 == 0 and i % 5 == 0:
         numbers.append(str(i))
